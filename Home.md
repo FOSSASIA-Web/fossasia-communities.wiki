@@ -16,6 +16,9 @@ Please add a) Name/Technology of community or person, b) contact information, c)
 - CIO Vietnam: https://www.facebook.com/ciovietnam.org/?fref=ts
 - STEM code lab: https://www.facebook.com/groups/stemcodelab/?ref=br_tf
 - Fablab (Hanoi, Saigon, Vietnam): https://www.facebook.com/groups/FabLabHanoi/
+- Drupal Vietnam: https://www.facebook.com/groups/drupalvn/
+- Drupal Hanoi: https://www.facebook.com/groups/drupalhanoi/
+- Magento Vietnam: http://www.magentovietnam.com/
 
 ## Other VN Groups/People
 - python:  https://www.facebook.com/khanhnnvn?fref=ts&ref=br_tf | ­ https://www.facebook.com/aloneroad?fref=ts
