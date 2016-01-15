@@ -8,6 +8,8 @@ Please add a) Name/Technology of community or person, b) contact information, c)
 - DockerVN: https://www.facebook.com/DockerSaigon/?fref=ts
 - Vietlug: https://www.facebook.com/groups/vietlug/
 - UbuntuVN: https://www.facebook.com/groups/foss.vn/
+- SaigonLug: http://saigonlug.org/ | https://groups.google.com/forum/#!forum/saigonlug
+- HanoiLug: http://lists.hanoilug.org/mailman/listinfo/hanoilug
 - ScalaVn: https://www.facebook.com/groups/scalavn/
 - Python VN: https://www.facebook.com/groups/pythonvn/
 - Ruby VN: https://www.facebook.com/groups/350726295133508/
